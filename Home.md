@@ -8,7 +8,7 @@ Tcodes:
 ![image](https://user-images.githubusercontent.com/12990241/197009831-20b7c79d-8ef7-4d6b-910d-5c5c8e4600bd.png)
 2. /OPT/AR_COA
 ![image](https://user-images.githubusercontent.com/12990241/197011462-35d9b17e-dae3-45e5-96df-f3933a3cc3e0.png)
-3. OAC0 - Create Content Repository ID
-   
-![image](https://user-images.githubusercontent.com/12990241/199284861-fce28b1e-4b28-440a-b9b5-07738c5b22da.png)
+3. OAC0 - Create Content Repository ID   
+![image](https://user-images.githubusercontent.com/12990241/199284932-48f3eecd-b971-4868-a1fe-2d587bd8f411.png)
+
 
