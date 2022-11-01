@@ -10,5 +10,8 @@ Tcodes:
 ![image](https://user-images.githubusercontent.com/12990241/197011462-35d9b17e-dae3-45e5-96df-f3933a3cc3e0.png)
 3. OAC0 - Create Content Repository ID   
 ![image](https://user-images.githubusercontent.com/12990241/199284932-48f3eecd-b971-4868-a1fe-2d587bd8f411.png)
+4. %HTTPS 
+   ![image](https://user-images.githubusercontent.com/12990241/199285506-d660bcd0-cc67-4b19-afaf-a0e3884a54c0.png)
+
 
 
