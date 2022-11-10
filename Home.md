@@ -12,6 +12,9 @@ Tcodes:
 ![image](https://user-images.githubusercontent.com/12990241/199284932-48f3eecd-b971-4868-a1fe-2d587bd8f411.png)
 4. %HTTPS 
    ![image](https://user-images.githubusercontent.com/12990241/199285506-d660bcd0-cc67-4b19-afaf-a0e3884a54c0.png)
-5.
+5. /OPT/VIM_VA2 - VIM Analytics: check whether an image is displayed
+    ![image](https://user-images.githubusercontent.com/12990241/201158872-5f213276-eb78-42f3-8844-b140c82ad914.png)
+
+
 
 
