@@ -6,6 +6,12 @@ Fiori Tiles: Install, Troubleshoot...etc.
 ![image](https://user-images.githubusercontent.com/12990241/197012071-41cf72df-872b-41d4-8f4a-348cceb77d95.png)
 
 Tcodes:
+
+## trx. OAWD - Store Documents
+Is used for uploading(scanning) Invoice documents
+![image](https://user-images.githubusercontent.com/12990241/210281658-df11dc13-5a02-4811-891f-a2942010bb37.png)
+
+
 1. /opt/vim_7cx1
 ![image](https://user-images.githubusercontent.com/12990241/197009831-20b7c79d-8ef7-4d6b-910d-5c5c8e4600bd.png)
 2. /OPT/AR_COA
