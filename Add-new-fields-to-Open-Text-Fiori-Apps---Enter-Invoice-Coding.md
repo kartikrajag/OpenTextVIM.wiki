@@ -17,6 +17,9 @@ Display following fields in Fiori in the Coding /Approval screen: Debit/Credit, 
 
 7. Adding fields to the high-level list
 ![image](https://user-images.githubusercontent.com/12990241/211439574-546249d9-254b-408e-9693-dbfbd8b90f48.png)
+8. Add fields here to the list
+![image](https://user-images.githubusercontent.com/12990241/211624414-428ff097-d621-431d-8cf5-6a0f8670b49e.png)
+
 
 
 
