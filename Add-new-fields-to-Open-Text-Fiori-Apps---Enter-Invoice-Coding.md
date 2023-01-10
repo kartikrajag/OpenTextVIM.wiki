@@ -1,7 +1,8 @@
 # Enhance Open Text Fiori App - Enter Invoice Coding.
 Display following fields in Fiori in the Coding /Approval screen: Debit/Credit, GL Account, Cost Center & WBS Element
 ![image](https://user-images.githubusercontent.com/12990241/211434492-aebc96a4-c2cd-467d-a0f9-02d807a6fbf5.png)
-1. Launch Tcode /OTX/PF00_IMG 
+1. Launch Tcode /OTX/PF00_IMG
+ 
 ![image](https://user-images.githubusercontent.com/12990241/211434958-b9d63788-92ed-4cec-a0b3-fc02c38bb76d.png)
 2. Identify the Workobject PS37_PRC_VIM_ECO (& PS37_VIM_EXPERT_CODING_FLX ) related to Fiori tile you need to customize and click Table View
 ![image](https://user-images.githubusercontent.com/12990241/211435693-db597427-b2b6-4eef-b6cd-05f91b2d88e9.png)
