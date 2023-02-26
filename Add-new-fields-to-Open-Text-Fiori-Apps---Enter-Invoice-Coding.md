@@ -20,6 +20,10 @@ Display following fields in Fiori in the Coding /Approval screen: Debit/Credit, 
 8. Add fields here to the list
 ![image](https://user-images.githubusercontent.com/12990241/211624414-428ff097-d621-431d-8cf5-6a0f8670b49e.png)
 
+9. The TR is moved but the entries are not reflecting, the issue could be another TR might have moved overwritten.
+  a) Reimport same transport, if has no effect
+  b). Create a brand new TR and move
+![image](https://user-images.githubusercontent.com/12990241/221443281-6b8b0baf-77fe-40ee-a919-cf011c26a205.png)
 
 
 
