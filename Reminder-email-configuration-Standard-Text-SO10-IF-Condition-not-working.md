@@ -1,9 +1,8 @@
 1. For non-prod we wanted to add additional note, that will display only in DEV, QA.
-   
-![image](https://user-images.githubusercontent.com/12990241/223798287-6d7c8a95-23db-4655-8e2e-e54566455b45.png)
-![image](https://user-images.githubusercontent.com/12990241/223798367-b9d0f61f-74f6-49f6-a559-768ee4ee0a61.png)
-Print- It displays in print output but not in email.
-![image](https://user-images.githubusercontent.com/12990241/223798525-42538bfc-48f8-4c86-bcd0-fb17b8ef5015.png)
+![image](https://user-images.githubusercontent.com/12990241/227994681-74b2139a-f070-4fcf-9d56-e2204a9f3bc2.png)
+![image](https://user-images.githubusercontent.com/12990241/227994739-7b607d6e-ca5c-4603-a0a0-94ad4f081079.png)
+
+![image](https://user-images.githubusercontent.com/12990241/227994789-4b740ec8-ea43-4a5b-ab27-2b332c3c822e.png)
 
 2. Configure Text & Function Module in tcode /OPT/VIM_8CX50
     
